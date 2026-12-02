@@ -49,7 +49,7 @@ annoyance that Linux/Unix users run into (e.g. a messy `~/Downloads`).
 - [ ] 16. Clean `$PATH`: duplicates and folders that no longer exist
 
 ### Daily friction
-- [ ] 17. Batch rename files (start from `book-renamer` in `/work/Work/Tools/Scripts/`)
+- [ ] 17. Batch rename files.
   - [ ] Generalise: spaces, odd characters and case for any files
   - [ ] Read title, author and year from PDF/EPUB metadata
   - [ ] Drop duplicate tags that differ only in case (`[Ml, ML]`)
