@@ -77,8 +77,12 @@ select = [
     "SIM",      # simplifications
     "PTH",      # prefer pathlib over os.path
     "S",        # bandit: security (e.g. shell=True)
+    "TID",      # tidy imports: absolute imports only
     "RUF",
 ]
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["S101"]   # assert is fine in tests
