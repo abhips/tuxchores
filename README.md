@@ -1,6 +1,10 @@
-# tuxchores
+<p align="center">
+  <img src="assets/tuxchores.png" width="160" alt="tuxchores logo: a broom sweeping a terminal window inside a shield">
+</p>
 
-A safe housekeeping tool for the Linux desktop.
+<h1 align="center">tuxchores</h1>
+
+<p align="center">A safe housekeeping tool for the Linux desktop.</p>
 
 > **Status:** early development. The chores below are planned and being
 > built one at a time.
@@ -96,3 +100,15 @@ The full backlog is in [TODO.md](TODO.md).
 uv run --with pytest pytest -q   # run tests
 ruff format && ruff check --fix  # format and lint
 ```
+
+## License
+
+Copyright (C) 2026 Abhilash PS
+
+`tuxchores` is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See [LICENSE](LICENSE) for the full text.
+
+The name "tuxchores" refers to this project. Forks are welcome under the
+license, but please give them a different name.

@@ -3,7 +3,7 @@
 
 # --- How to build the package -------------------------------------------
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 # --- What the package is -------------------------------------------------
@@ -13,6 +13,8 @@ version = "0.1.0"
 description = "A safe housekeeping tool for the Linux desktop"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 authors = [{ name = "Abhilash PS" }]
 keywords = ["linux", "cleanup", "housekeeping", "cli", "automation"]
 classifiers = [
